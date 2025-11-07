@@ -1,0 +1,63 @@
+section {
+  max-width: 1200px;
+  padding: 16px 32px;
+  margin: 0 auto;
+}
+
+.container {
+  max-width: 1152px;
+  display: flex;
+  /* gap: 20px; */
+  flex-wrap: wrap;
+
+}
+
+.card {
+  width: 25%;
+  border: 1px solid gray;
+  border-radius: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  flex-direction: column;
+}
+
+.box2 {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  flex-direction: column;
+  color: gray;
+  font-weight: 400;
+  font-size: 12px;
+}
+
+.box3 {
+  display: inline;
+}
+
+.jobType {
+  color:gray;
+  font-weight: 600;
+  padding: 5px ;
+  border: 1px solid gray;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 10px;
+}
+
+h3 {
+  font-weight: bold;
+  display: inline;
+  margin: 8px;
+}
+
+img {
+  aspect-ratio: 1/1;
+  object-fit: contain;
+  border: 1px solid gray;
+  border-radius: 8px;
+  width: 60px;
+  display: inline;
+  margin: 8px;
+}
